@@ -2,8 +2,10 @@
  
 Estudiante de **2º de Desarrollo de Aplicaciones Multiplataforma (DAM)** en el IES Virrey Morcillo · Villarrobledo (Albacete)
  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mansdiaz/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mansdiaz07@gmail.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/mansdiaz/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:mansdiaz07@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
  
 ---
  
