@@ -14,7 +14,7 @@
 
 ## 🎯 Lo que busco
 
-Prácticas (FCT) en Villarrobledo, Albacete o Madrid, con la idea de seguir creciendo en la empresa una vez terminen.
+Prácticas (FCT) a partir de marzo en Villarrobledo, Albacete o Madrid, con la idea de seguir creciendo en la empresa una vez terminen.
 
 <br>
 
@@ -36,10 +36,13 @@ Prácticas (FCT) en Villarrobledo, Albacete o Madrid, con la idea de seguir crec
 ### 🖥️ Sistemas y redes
 
 - **Técnico en Sistemas Microinformáticos y Redes (SMR)**
-- **Linux**: manejo por terminal y administración básica
+- **Linux (Ubuntu y Ubuntu Server)**: manejo por terminal y administración de servidores
 - **Windows y Windows Server**: instalación y configuración
+- **macOS**: uso avanzado, terminal, configuración del sistema y mantenimiento
 - **Redes**: configuración de redes locales y servicios (DHCP, DNS)
 - Montaje y mantenimiento de equipos
+
+<img src="gif/Linux.gif" alt="Linux" height="28"> <img src="gif/Ubuntu%20Server.gif" alt="Ubuntu Server" height="28"> <img src="gif/macOS.gif" alt="macOS" height="28"> <br> <img src="gif/Windows.gif" alt="Windows" height="28"> <img src="gif/Windows%20Server.gif" alt="Windows Server" height="28">
 
 <br>
 
