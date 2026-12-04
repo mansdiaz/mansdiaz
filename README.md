@@ -15,7 +15,7 @@
 
 Prácticas (FCT) en Villarrobledo, Albacete o Madrid, con la idea de seguir creciendo en la empresa una vez terminen.
 
----
+<br>
 
 ## 🎓 Formación
 
@@ -40,7 +40,7 @@ Prácticas (FCT) en Villarrobledo, Albacete o Madrid, con la idea de seguir crec
 - **Redes**: configuración de redes locales y servicios (DHCP, DNS)
 - Montaje y mantenimiento de equipos
 
----
+<br>
 
 ## 🚀 Por mi cuenta
 
