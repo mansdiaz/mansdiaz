@@ -9,9 +9,10 @@
   <a href="mailto:mansdiaz07@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
----
 
-### 🎯 Lo que busco
+<br>
+
+## 🎯 Lo que busco
 
 Prácticas (FCT) en Villarrobledo, Albacete o Madrid, con la idea de seguir creciendo en la empresa una vez terminen.
 
